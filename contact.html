@@ -1,152 +1,181 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Robotics Team | Contact</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-ro="Contact — Seramitae Robotics">Contact — Seramitae Robotics</title>
+  <meta name="description" content="Contact Seramitae, FIRST Tech Challenge team 23486 from Galați: sponsorship, joining the team, or general questions." data-ro-content="Contactează Seramitae, echipa FIRST Tech Challenge 23486 din Galați: sponsorizare, înscriere în echipă sau întrebări generale.">
+  <link rel="canonical" href="https://www.seramitae.ro/contact.html">
+  <meta name="theme-color" content="#080809">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Seramitae Robotics">
+  <meta property="og:title" content="Contact — Seramitae Robotics">
+  <meta property="og:description" content="Sponsorship, joining the team, or general questions for FTC team 23486 from Galați, Romania.">
+  <meta property="og:url" content="https://www.seramitae.ro/contact.html">
+  <meta property="og:image" content="https://www.seramitae.ro/assets/web/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ro_RO">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');try{if(localStorage.getItem('seramitae-language')==='ro')document.documentElement.lang='ro'}catch(e){}setTimeout(function(){if(!window.__seramitae)document.documentElement.classList.add('no-reveal')},2500);</script>
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-    <header class="header">
-        <div class="container header-container">
-            <a href="index.html" class="logo">
-                <img src="assets/logos/teamlogo.png" alt="Seramitae Robotics logo">
-                <span class="brand-name">SERAMITAE</span>
-            </a>
-            <nav class="nav">
-                <ul class="nav-list">
-                    <li><a href="index.html" class="nav-link">Home</a></li>
-                    <li><a href="about.html" class="nav-link">About Us</a></li>
-                    <li><a href="robots.html" class="nav-link">Robots</a></li>
-                    <li><a href="contact.html" class="nav-link active nav-cta">Contact</a></li>
+  <a class="skip-link" href="#main" data-ro="Sari la conținut">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="wrap site-header__inner">
+      <a class="brand" href="./" aria-label="Seramitae, home" data-ro-aria-label="Seramitae, pagina principală">
+        <img src="assets/web/teamlogo.webp" width="36" height="36" alt="">
+        <span class="brand__name" translate="no">Seramitae</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main" data-ro-aria-label="Principal">
+        <ul class="site-nav__list" role="list">
+          <li><a class="site-nav__link" href="./" data-ro="Acasă">Home</a></li>
+          <li><a class="site-nav__link" href="about.html" data-ro="Despre noi">About</a></li>
+          <li><a class="site-nav__link" href="robots.html" data-ro="Roboți">Robots</a></li>
+          <li><a class="site-nav__link" href="contact.html" aria-current="page">Contact</a></li>
+          <li class="site-nav__indicator" aria-hidden="true" role="presentation"></li>
+        </ul>
+        <div class="site-nav__footer meta">
+          <a href="mailto:seramitae.robotica@gmail.com">seramitae.robotica@gmail.com</a>
+          <span data-ro="Echipa FTC 23486, Galați">FTC Team 23486, Galați</span>
+        </div>
+      </nav>
+      <button class="lang-toggle" type="button" data-lang-toggle aria-label="Schimbă limba în română"><span data-lang="en">EN</span><span data-lang="ro">RO</span></button>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap page-head__inner">
+        <h1 class="display page-head__title" data-ro="Ia legătura cu noi">Get in touch</h1>
+        <div class="page-head__aside">
+          <p class="page-head__sub" data-ro="Ai întrebări? Vrei să ne susții sau să te alături echipei? Scrie-ne mai jos.">Have questions? Want to sponsor us or join the team? Reach out below.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap contact">
+        <div>
+          <h2 class="h-section" data-ro="Trimite-ne un mesaj">Send us a message</h2>
+          <form class="form" id="contactForm" data-contact-form data-mail-to="seramitae.robotica@gmail.com">
+            <div class="form__row">
+              <div class="field">
+                <label for="name" data-ro="Nume complet">Full name</label>
+                <input type="text" id="name" name="name" autocomplete="name" required placeholder="John Doe" data-ro-placeholder="Ion Popescu">
+              </div>
+              <div class="field">
+                <label for="email" data-ro="Adresă de email">Email address</label>
+                <input type="email" id="email" name="email" autocomplete="email" spellcheck="false" required placeholder="john@example.com" data-ro-placeholder="ion@exemplu.ro">
+              </div>
+            </div>
+            <div class="field">
+              <label for="subject" data-ro="Subiect">Subject</label>
+              <select id="subject" name="subject">
+                <option value="general" data-ro="Întrebare generală">General inquiry</option>
+                <option value="sponsorship" data-ro="Sponsorizare">Sponsorship</option>
+                <option value="joining" data-ro="Alătură-te echipei">Joining the team</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message" data-ro="Mesaj">Message</label>
+              <textarea id="message" name="message" rows="6" required placeholder="Your message here…" data-ro-placeholder="Mesajul tău aici…"></textarea>
+            </div>
+            <div class="form__foot">
+              <button type="submit" class="btn btn--primary" data-ro="Trimite mesajul">Send message</button>
+              <p class="form__note" data-ro="Se deschide Gmail într-o filă nouă, cu mesajul deja completat.">Opens Gmail in a new tab with your message already filled in.</p>
+            </div>
+            <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+          </form>
+        </div>
+
+        <div>
+          <h2 class="h-section" data-ro="Date de contact">Contact details</h2>
+          <dl class="details">
+            <div class="details__item">
+              <dt>Email</dt>
+              <dd><a href="mailto:seramitae.robotica@gmail.com">seramitae.robotica@gmail.com</a></dd>
+            </div>
+            <div class="details__item">
+              <dt data-ro="Telefon">Phone</dt>
+              <dd><a href="tel:+40749276129">+40 749 276 129</a></dd>
+            </div>
+            <div class="details__item">
+              <dt data-ro="Locația noastră">Our location</dt>
+              <dd>Strada Brăilei 134<br>800379 Galați</dd>
+            </div>
+            <div class="details__item">
+              <dt data-ro="Urmărește-ne">Follow us</dt>
+              <dd>
+                <ul class="socials" role="list">
+                  <li><a href="https://www.youtube.com/@Seramitae-official">YouTube</a></li>
+                  <li><a href="https://www.instagram.com/clr_seramitae/">Instagram</a></li>
+                  <li><a href="https://www.tiktok.com/@seramitae">TikTok</a></li>
+                  <li><a href="https://github.com/SERAMITAE">GitHub</a></li>
                 </ul>
-                <div class="site-controls" aria-label="Site preferences">
-                    <button class="control-button theme-toggle" type="button" aria-label="Switch to light mode" title="Light mode">☼</button>
-                    <button class="control-button language-toggle" type="button" aria-label="Switch language to Romanian">RO</button>
-                </div>
-                <button class="mobile-menu-btn" aria-label="Toggle menu">
-                    <span></span><span></span><span></span>
-                </button>
-            </nav>
-        </div>
-    </header>
-
-    <main>
-        <section class="page-hero">
-            <div class="container">
-                <h1 class="page-title">Get In Touch</h1>
-                <p class="page-subtitle">Have questions? Want to sponsor us or join the team? Reach out below.</p>
+              </dd>
             </div>
-        </section>
-
-        <section class="section">
-            <div class="container contact-grid">
-                <!-- Contact Form -->
-                <div class="contact-form-wrapper fade-in">
-                    <h2 class="section-title">Send us a Message</h2>
-                    <div class="title-underline"></div>
-                    <form class="contact-form" id="contactForm">
-                        <div class="form-group">
-                            <label for="name">Full Name</label>
-                            <input type="text" id="name" name="name" required placeholder="John Doe">
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <input type="email" id="email" name="email" required placeholder="john@example.com">
-                        </div>
-                        <div class="form-group">
-                            <label for="subject">Subject</label>
-                            <select id="subject" name="subject">
-                                <option value="general">General Inquiry</option>
-                                <option value="sponsorship">Sponsorship</option>
-                                <option value="joining">Joining the Team</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" required placeholder="Your message here..."></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                    </form>
-                </div>
-
-                <!-- Contact Info -->
-                <div class="contact-info fade-in">
-                    <div class="info-card">
-                        <h3>Our Location</h3>
-                        <div class="contact-map">
-                            <iframe
-                                src="https://www.google.com/maps?q=45.4287547,28.0325268&z=17&output=embed"
-                                title="Colegiul Național Costache Negri, Galați"
-                                loading="lazy"
-                                referrerpolicy="no-referrer-when-downgrade">
-                            </iframe>
-                        </div>
-                        <p style="margin-top: 1rem;">Strada Brăilei 134<br>800379 Galați</p>
-                    </div>
-                    <div class="info-card">
-                        <h3>Contact Details</h3>
-                        <p><strong>Email:</strong> seramitae.robotica@gmail.com</p>
-                        <p><strong>Phone:</strong> +40 749 276 129</p>
-                    </div>
-                    <div class="info-card">
-                        <h3>Follow Us</h3>
-                        <div class="social-links" style="margin-top: 0.5rem;">
-                            <a href="https://www.youtube.com/@Seramitae-official" class="social-link">YouTube</a>
-                            <a href="https://www.instagram.com/clr_seramitae/" class="social-link">Instagram</a>
-                            <a href="https://github.com/SERAMITAE" class="social-link">GitHub</a>
-                            <a href="https://www.tiktok.com/@seramitae" class="social-link">TikTok</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container footer-bottom">
-            <p>&copy; Seramitae - FTC Team 23486</p>
+          </dl>
+          <div class="map">
+            <iframe src="https://www.google.com/maps?q=45.4287547,28.0325268&amp;z=17&amp;output=embed" title="Map: Colegiul Național Costache Negri, Galați" data-ro-title="Hartă: Colegiul Național Costache Negri, Galați" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
         </div>
-    </footer>
+      </div>
+    </section>
+  </main>
 
-    <!-- Form Handling Script -->
-    <script>
-        document.getElementById('contactForm').addEventListener('submit', function(event) {
-            // 1. Prevent the default form submission (which would just reload the page)
-            event.preventDefault();
-
-            // 2. Get values from the form inputs
-            const name = document.getElementById('name').value;
-            const email = document.getElementById('email').value;
-            const subjectType = document.getElementById('subject').value;
-            const message = document.getElementById('message').value;
-
-            // 3. Define your pre-established email address here
-            const targetEmail = "seramitae.robotica@gmail.com"; // <-- CHANGE THIS TO YOUR EMAIL
-
-            // 4. Construct the subject (Full Name as requested) and email body
-            const emailSubject = encodeURIComponent(name);
-            const emailBody = encodeURIComponent(
-                `From: ${name}\n` +
-                `Reply-To: ${email}\n` +
-                `Inquiry Type: ${subjectType}\n\n` +
-                `Message:\n${message}`
-            );
-
-            // 5. Create the Gmail compose URL
-            const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${targetEmail}&su=${emailSubject}&body=${emailBody}`;
-
-            // 6. Open Gmail in a new tab
-            window.open(gmailUrl, '_blank');
-
-            // Optional: Clear the form after opening the email client
-            // this.reset();
-        });
-    </script>
-
-    <script src="js/main.js"></script>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <img src="assets/web/teamlogo.webp" width="48" height="48" alt="Seramitae logo" data-ro-alt="Sigla Seramitae" loading="lazy">
+          <p data-ro="O echipă de robotică formată din elevi, care concurează în FIRST Tech Challenge.">A student-led robotics team competing in FIRST Tech Challenge.</p>
+        </div>
+        <nav aria-labelledby="footer-links">
+          <h2 id="footer-links" data-ro="Linkuri rapide">Quick links</h2>
+          <ul>
+            <li><a href="./" data-ro="Acasă">Home</a></li>
+            <li><a href="about.html" data-ro="Despre noi">About us</a></li>
+            <li><a href="robots.html" data-ro="Roboți">Robots</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 data-ro="Date de contact">Contact info</h2>
+          <address>
+            Strada Brăilei 134<br>800379 Galați<br>
+            <a href="mailto:seramitae.robotica@gmail.com">seramitae.robotica<wbr>@gmail.com</a><br>
+            <a href="tel:+40749276129">+40 749 276 129</a>
+          </address>
+        </div>
+        <div>
+          <h2 data-ro="Urmărește-ne">Follow us</h2>
+          <ul>
+            <li><a href="https://www.youtube.com/@Seramitae-official">YouTube</a></li>
+            <li><a href="https://www.instagram.com/clr_seramitae/">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@seramitae">TikTok</a></li>
+            <li><a href="https://github.com/SERAMITAE">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="site-footer__mark" aria-hidden="true" translate="no">Seramitae</p>
+      <div class="site-footer__bottom">
+        <p data-ro="© Seramitae — Echipa FTC 23486">© Seramitae — FTC Team 23486</p>
+        <button class="to-top" type="button" data-to-top><span class="to-top__mark" aria-hidden="true"></span><span data-ro="Înapoi sus">Back to top</span></button>
+        <p data-ro="Galați, România">Galați, Romania</p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

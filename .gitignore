@@ -1,0 +1,8 @@
+# Agent skills (installed locally via `npx skills add`)
+.agents/
+.claude/
+skills-lock.json
+
+redesign-report/
+# Full-size photo originals (only the web-sized WebP versions are published)
+assets/web/originals/

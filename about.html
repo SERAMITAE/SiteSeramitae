@@ -1,315 +1,370 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Robotics Team | About Us</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-ro="Despre noi — Seramitae Robotics">About Us — Seramitae Robotics</title>
+  <meta name="description" content="Meet Seramitae #23486: the students, mentors, alumni, and connections behind our FIRST Tech Challenge team from Galați, Romania." data-ro-content="Cunoaște Seramitae #23486: elevii, mentorii, alumni și conexiunile din spatele echipei noastre FIRST Tech Challenge din Galați.">
+  <link rel="canonical" href="https://www.seramitae.ro/about.html">
+  <meta name="theme-color" content="#080809">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Seramitae Robotics">
+  <meta property="og:title" content="About Us — Seramitae Robotics">
+  <meta property="og:description" content="The students, mentors, alumni, and connections behind FIRST Tech Challenge team 23486 from Galați, Romania.">
+  <meta property="og:url" content="https://www.seramitae.ro/about.html">
+  <meta property="og:image" content="https://www.seramitae.ro/assets/web/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ro_RO">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');try{if(localStorage.getItem('seramitae-language')==='ro')document.documentElement.lang='ro'}catch(e){}setTimeout(function(){if(!window.__seramitae)document.documentElement.classList.add('no-reveal')},2500);</script>
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-    <header class="header">
-        <div class="container header-container">
-            <a href="index.html" class="logo">
-                <img src="assets/logos/teamlogo.png" alt="Seramitae Robotics logo">
-                <span class="brand-name">SERAMITAE</span>
-            </a>
-            <nav class="nav">
-                <ul class="nav-list">
-                    <li><a href="index.html" class="nav-link">Home</a></li>
-                    <li><a href="about.html" class="nav-link active">About Us</a></li>
-                    <li><a href="robots.html" class="nav-link">Robots</a></li>
-                    <li><a href="contact.html" class="nav-link nav-cta">Contact</a></li>
-                </ul>
-                <div class="site-controls" aria-label="Site preferences">
-                    <button class="control-button theme-toggle" type="button" aria-label="Switch to light mode" title="Light mode">☼</button>
-                    <button class="control-button language-toggle" type="button" aria-label="Switch language to Romanian">RO</button>
-                </div>
-                <button class="mobile-menu-btn" aria-label="Toggle menu">
-                    <span></span><span></span><span></span>
-                </button>
-            </nav>
+  <a class="skip-link" href="#main" data-ro="Sari la conținut">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="wrap site-header__inner">
+      <a class="brand" href="./" aria-label="Seramitae, home" data-ro-aria-label="Seramitae, pagina principală">
+        <img src="assets/web/teamlogo.webp" width="36" height="36" alt="">
+        <span class="brand__name" translate="no">Seramitae</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main" data-ro-aria-label="Principal">
+        <ul class="site-nav__list" role="list">
+          <li><a class="site-nav__link" href="./" data-ro="Acasă">Home</a></li>
+          <li><a class="site-nav__link" href="about.html" aria-current="page" data-ro="Despre noi">About</a></li>
+          <li><a class="site-nav__link" href="robots.html" data-ro="Roboți">Robots</a></li>
+          <li><a class="site-nav__link" href="contact.html">Contact</a></li>
+          <li class="site-nav__indicator" aria-hidden="true" role="presentation"></li>
+        </ul>
+        <div class="site-nav__footer meta">
+          <a href="mailto:seramitae.robotica@gmail.com">seramitae.robotica@gmail.com</a>
+          <span data-ro="Echipa FTC 23486, Galați">FTC Team 23486, Galați</span>
         </div>
-    </header>
+      </nav>
+      <button class="lang-toggle" type="button" data-lang-toggle aria-label="Schimbă limba în română"><span data-lang="en">EN</span><span data-lang="ro">RO</span></button>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
 
-    <main>
-        <section class="page-hero">
-            <div class="container">
-                <h1 class="page-title">About Our Team</h1>
-                <p class="page-subtitle">A student-led FIRST Tech Challenge team from Galați, Romania, building robots and growing a stronger STEM community.</p>
-            </div>
-        </section>
-
-        <section class="section">
-            <div class="container">
-                <div class="about-grid">
-                    <div class="about-image fade-in">
-                        <img class="about-mission-photo" src="assets/images/our-mission-outreach.png" alt="A Seramitae team member demonstrating a robot to children">
-                    </div>
-                    <div class="about-text fade-in">
-                        <h2 class="section-title">Our Mission</h2>
-                        <div class="title-underline"></div>
-                        <p>Seramitae #23486 began four years ago at the “Costache Negri” National College, where two students and their physics teacher turned a shared passion for technology into a robotics club. Today, we compete in FIRST Tech Challenge and develop skills across mechanical design, programming, CAD, 3D printing, drive team, and outreach.</p>
-                        <p>We build more than robots. Through projects such as Caravana Seramitae and STEM Beyond Borders, we create hands-on STEM experiences, mentor younger students, and collaborate with FIRST communities in Romania and abroad. Guided by our mentors, we learn to test ideas, improve through mistakes, and support one another as a team.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CURRENT TEAM MEMBERS -->
-        <section class="section bg-secondary">
-            <div class="container">
-                <div class="section-header fade-in">
-                    <h2 class="section-title">Current Team Members</h2>
-                    <div class="title-underline"></div>
-                </div>
-                <div class="team-grid">
-                    <!-- Moise -->
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/team_photos/mihai_moisescu_cropped.png" alt="Moise Petronel"></div>
-                        <div class="card-content">
-                            <h3>Moisescu Mihai</h3>
-                            <p class="text-accent">Mechanics</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <!-- Stefan -->
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/team_photos/stefan_tanasov_cropped.png" alt="Tanasov Stefan"></div>
-                        <div class="card-content">
-                            <h3>Tanasov Stefan</h3>
-                            <p class="text-accent">Team Leader, Mechanics Leader, Drive Team</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <!-- Iustin -->
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/team_photos/iustin_mihaila_cropped.png" alt="Mihăilă Iustin"></div>
-                        <div class="card-content">
-                            <h3>Mihăilă Iustin</h3>
-                            <p class="text-accent">Mechanics</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <!-- Cristiana -->
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/team_photos/cristiana_dica_cropped.png" alt="Dica Cristiana"></div>
-                        <div class="card-content">
-                            <h3>Dica Cristiana</h3>
-                            <p class="text-accent">Mechanics</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <!-- Purice -->
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/team_photos/stefan_purice_cropped.png" alt="Purice Stefan"></div>
-                        <div class="card-content">
-                            <h3>Purice Stefan</h3>
-                            <p class="text-accent">Mechanics</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <!-- Matteo -->
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/team_photos/matteo_patrasc_cropped.png" alt="Patrasc Matteo"></div>
-                        <div class="card-content">
-                            <h3>Patrasc Matteo</h3>
-                            <p class="text-accent">Programming Leader, Drive Team</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <!-- Cosmin -->
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/team_photos/cosmin_popoiu_cropped.png" alt="Popoiu Cosmin"></div>
-                        <div class="card-content">
-                            <h3>Popoiu Cosmin</h3>
-                            <p class="text-accent">Programming</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <!-- Ioana R -->
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/team_photos/ioana_rusu_cropped.png" alt="Rusu Ioana"></div>
-                        <div class="card-content">
-                            <h3>Rusu Ioana</h3>
-                            <p class="text-accent">Programming, PR</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <!-- Amana -->
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/team_photos/amana_cristea_cropped.png" alt="Cristea Amana"></div>
-                        <div class="card-content">
-                            <h3>Cristea Amana</h3>
-                            <p class="text-accent">Programming, PR</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <!-- Briana -->
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/team_photos/briana_eftinca_cropped.png" alt="Eftinca Briana"></div>
-                        <div class="card-content">
-                            <h3>Eftinca Briana</h3>
-                            <p class="text-accent">PR Leader</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <!-- Ioana D -->
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/team_photos/ioana_dinu_cropped.png" alt="Dinu Ioana"></div>
-                        <div class="card-content">
-                            <h3>Dinu Ioana</h3>
-                            <p class="text-accent">PR</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <!-- Carla -->
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/team_photos/carla_iordachi_cropped.png" alt="Iordachi Carla"></div>
-                        <div class="card-content">
-                            <h3>Iordachi Carla</h3>
-                            <p class="text-accent">PR</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <!-- Alexandra -->
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/team_photos/alexandra_rotaru_cropped.png" alt="Rotaru Alexandra"></div>
-                        <div class="card-content">
-                            <h3>Rotaru Alexandra</h3>
-                            <p class="text-accent">PR</p>
-                            <p></p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CATEGORY 2: ALUMNI, MENTORS & SPONSORS -->
-        <section class="section">
-            <div class="container">
-                <div class="section-header fade-in">
-                    <h2 class="section-title">Alumni, Mentors & Connections</h2>
-                    <div class="title-underline"></div>
-                </div>
-                <div class="team-grid">
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/mentors_alumni_connections/dl_drujescu_cropped.png" alt="Dl Drujescu"></div>
-                        <div class="card-content">
-                            <h3>Dl Drujescu</h3>
-                            <p class="text-accent">Mentor</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/mentors_alumni_connections/dna_stratulat_cropped.png" alt="Dna Stratulat"></div>
-                        <div class="card-content">
-                            <h3>Dna Stratulat</h3>
-                            <p class="text-accent">Mentor</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/mentors_alumni_connections/vlad_cropped.png" alt="Vlad"></div>
-                        <div class="card-content">
-                            <h3>Vlad</h3>
-                            <p class="text-accent">Mentor</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/mentors_alumni_connections/alina_matric_cropped.png" alt="Alina Matric"></div>
-                        <div class="card-content">
-                            <h3>Alina Matric</h3>
-                            <p class="text-accent">Connection</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/mentors_alumni_connections/robert_cropped.png" alt="Robert"></div>
-                        <div class="card-content">
-                            <h3>Robert</h3>
-                            <p class="text-accent">Alumni</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/mentors_alumni_connections/gabi_cropped.png" alt="Gabi"></div>
-                        <div class="card-content">
-                            <h3>Gabi</h3>
-                            <p class="text-accent">Alumni</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/mentors_alumni_connections/lavinia_nicolau_cropped.png" alt="Lavinia"></div>
-                        <div class="card-content">
-                            <h3>Lavinia</h3>
-                            <p class="text-accent">Alumni</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/mentors_alumni_connections/rares_mihai_cropped.png" alt="Rares"></div>
-                        <div class="card-content">
-                            <h3>Rares</h3>
-                            <p class="text-accent">Alumni</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/mentors_alumni_connections/piet_ter_schure_cropped.png" alt="Piet ter Schure"></div>
-                        <div class="card-content">
-                            <h3>Piet ter Schure</h3>
-                            <p class="text-accent">Connection</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/mentors_alumni_connections/dl_voiculescu_cropped.png" alt="Dl Voiculescu"></div>
-                        <div class="card-content">
-                            <h3>Dl Voiculescu</h3>
-                            <p class="text-accent">Connection</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/mentors_alumni_connections/alexandra_neacsu_cropped.png" alt="Alexandra Neacsu"></div>
-                        <div class="card-content">
-                            <h3>Alexandra Neacsu</h3>
-                            <p class="text-accent">Connection</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/mentors_alumni_connections/mihaela_alexandrescu_cropped.png" alt="Mihaela Alexandrescu"></div>
-                        <div class="card-content">
-                            <h3>Mihaela Alexandrescu</h3>
-                            <p class="text-accent">Connection</p>
-                            <p></p>
-                        </div>
-                    </div>
-                    <div class="card team-card fade-in">
-                        <div class="placeholder-box placeholder-avatar"><img src="assets/images/mentors_alumni_connections/catalin_pruteanu.png" alt="Catalin Pruteanu"></div>
-                        <div class="card-content">
-                            <h3>Catalin Pruteanu</h3>
-                            <p class="text-accent">Connection</p>
-                            <p></p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container footer-bottom">
-            <p>&copy; Seramitae - FTC Team 23486</p>
+  <main id="main" class="has-subnav">
+    <section class="page-head">
+      <div class="wrap page-head__inner">
+        <h1 class="display page-head__title" data-ro="Despre echipa noastră">About our team</h1>
+        <div class="page-head__aside">
+          <p class="page-head__sub" data-ro="O echipă FIRST Tech Challenge formată din elevi din Galați, România, care construiește roboți și dezvoltă comunitatea STEM.">A student-led FIRST Tech Challenge team from Galați, Romania, building robots and growing a stronger STEM community.</p>
         </div>
-    </footer>
-    <script src="js/main.js"></script>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="mission-title">
+      <div class="wrap">
+        <div class="grid split story">
+          <figure class="split__media" data-reveal="wipe-x">
+            <div class="frame__clip">
+              <img src="assets/web/team-stage-1440.webp" srcset="assets/web/team-stage-760.webp 760w, assets/web/team-stage-1440.webp 1440w" sizes="(min-width: 1024px) 58vw, 94vw" width="1440" height="746" alt="Seramitae team members holding the team banner, with their robot, at a FIRST Tech Challenge Romania event" data-ro-alt="Membrii Seramitae cu bannerul echipei și robotul, la un eveniment FIRST Tech Challenge România" loading="lazy" decoding="async">
+            </div>
+          </figure>
+          <div class="split__text prose">
+            <h2 class="h-section" id="mission-title" data-ro="Misiunea noastră">Our mission</h2>
+            <p data-ro="Seramitae #23486 a început acum patru ani la Colegiul Național „Costache Negri”, unde doi elevi și profesorul lor de fizică au transformat pasiunea pentru tehnologie într-un club de robotică. Astăzi concurăm în FIRST Tech Challenge și ne dezvoltăm abilitățile în design mecanic, programare, CAD, imprimare 3D, drive team și outreach.">Seramitae #23486 began four years ago at the “Costache Negri” National College, where two students and their physics teacher turned a shared passion for technology into a robotics club. Today, we compete in FIRST Tech Challenge and develop skills across mechanical design, programming, CAD, 3D printing, drive team, and outreach.</p>
+          </div>
+        </div>
+        <div class="grid split split--flip story">
+          <figure class="split__media" data-reveal="wipe-x">
+            <div class="frame__clip parallax">
+              <img src="assets/web/our-mission-outreach.webp" width="620" height="322" alt="A Seramitae team member demonstrating a robot to children" data-ro-alt="Un membru Seramitae prezintă un robot unor copii" loading="lazy" decoding="async">
+            </div>
+          </figure>
+          <div class="split__text prose">
+            <h2 class="h-section" data-ro="Mai mult decât roboți">More than robots</h2>
+            <p data-ro="Construim mai mult decât roboți. Prin proiecte precum Caravana Seramitae și STEM Beyond Borders, creăm experiențe STEM practice, mentorăm elevi mai mici și colaborăm cu comunități FIRST din România și din străinătate. Ghidați de mentori, învățăm să testăm idei, să progresăm prin greșeli și să ne susținem ca echipă.">We build more than robots. Through projects such as Caravana Seramitae and STEM Beyond Borders, we create hands-on STEM experiences, mentor younger students, and collaborate with FIRST communities in Romania and abroad. Guided by our mentors, we learn to test ideas, improve through mistakes, and support one another as a team.</p>
+          </div>
+        </div>
+        <ul class="moments" role="list">
+          <li>
+            <figure>
+              <div class="frame__clip moments__clip"><img src="assets/web/team-booth-purple-640.webp" srcset="assets/web/team-booth-purple-640.webp 640w, assets/web/team-booth-purple-1024.webp 1024w" sizes="(min-width: 768px) 31vw, 94vw" width="1024" height="768" alt="Seramitae team members in purple team shirts at their competition booth, with sponsor banners behind them" data-ro-alt="Membri Seramitae în tricourile mov ale echipei, la standul de competiție, cu bannerele sponsorilor în spate" loading="lazy" decoding="async"></div>
+              <figcaption class="meta" data-ro="La standul echipei">At the team booth</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <div class="frame__clip moments__clip"><img src="assets/web/team-outdoor-stage-640.webp" srcset="assets/web/team-outdoor-stage-640.webp 640w, assets/web/team-outdoor-stage-1024.webp 1024w" sizes="(min-width: 768px) 31vw, 94vw" width="1024" height="768" alt="Seramitae team members on an outdoor stage with a robot, under a screen reading “Mulțumim”" data-ro-alt="Membri Seramitae pe o scenă în aer liber, cu un robot, sub un ecran pe care scrie „Mulțumim”" loading="lazy" decoding="async"></div>
+              <figcaption class="meta" data-ro="Pe o scenă în aer liber">On an outdoor stage</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <div class="frame__clip moments__clip"><img src="assets/web/team-outdoor-booth-640.webp" srcset="assets/web/team-outdoor-booth-640.webp 640w, assets/web/team-outdoor-booth-1024.webp 1024w" sizes="(min-width: 768px) 31vw, 94vw" width="1024" height="768" alt="Seramitae team members under a white tent at an outdoor booth, behind a table with the SERAMITAE 23486 banner" data-ro-alt="Membri Seramitae sub un cort alb, la un stand în aer liber, în spatele unei mese cu bannerul SERAMITAE 23486" loading="lazy" decoding="async"></div>
+              <figcaption class="meta" data-ro="La un stand în aer liber">At an outdoor booth</figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <nav class="season-nav" aria-label="Team departments" data-ro-aria-label="Departamentele echipei">
+      <div class="wrap">
+        <ul class="season-nav__list" role="list">
+          <li><a class="season-nav__link" href="#dept-mechanics" data-season-link data-ro="Mecanică">Mechanics</a></li>
+          <li><a class="season-nav__link" href="#dept-programming" data-season-link data-ro="Programare">Programming</a></li>
+          <li><a class="season-nav__link" href="#dept-pr" data-season-link>PR</a></li>
+          <li><a class="season-nav__link" href="#dept-mentors" data-season-link data-ro="Mentori">Mentors</a></li>
+          <li><a class="season-nav__link" href="#dept-alumni" data-season-link>Alumni</a></li>
+          <li><a class="season-nav__link" href="#dept-connections" data-season-link data-ro="Conexiuni">Connections</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="section" aria-labelledby="team-title">
+      <div class="wrap">
+        <div class="roster__intro">
+          <h2 class="h-section" id="team-title" data-ro="Membrii actuali ai echipei">Current team members</h2>
+          <p class="muted" data-ro="13 membri, în trei departamente: mecanică, programare și PR.">13 members across three departments: mechanics, programming, and PR.</p>
+        </div>
+
+        <div class="dept" id="dept-mechanics">
+          <div class="dept__head">
+            <h3 class="dept__name" data-ro="Mecanică">Mechanics</h3>
+            <p class="meta dept__count" data-ro="5 membri">5 members</p>
+          </div>
+          <ul class="people" role="list" data-stagger>
+            <li class="person" data-lead data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/stefan-tanasov.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Tanasov Stefan</p>
+              <p class="person__role" data-ro="Lider de echipă, Lider mecanică, Drive Team">Team Leader, Mechanics Leader, Drive Team</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/mihai-moisescu.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Moisescu Mihai</p>
+              <p class="person__role" data-ro="Mecanică">Mechanics</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/iustin-mihaila.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Mihăilă Iustin</p>
+              <p class="person__role" data-ro="Mecanică">Mechanics</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/cristiana-dica.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Dica Cristiana</p>
+              <p class="person__role" data-ro="Mecanică">Mechanics</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/stefan-purice.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Purice Stefan</p>
+              <p class="person__role" data-ro="Mecanică">Mechanics</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="dept" id="dept-programming">
+          <div class="dept__head">
+            <h3 class="dept__name" data-ro="Programare">Programming</h3>
+            <p class="meta dept__count" data-ro="4 membri">4 members</p>
+          </div>
+          <ul class="people" role="list" data-stagger>
+            <li class="person" data-lead data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/matteo-patrasc.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Patrasc Matteo</p>
+              <p class="person__role" data-ro="Lider programare, Drive Team">Programming Leader, Drive Team</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/cosmin-popoiu.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Popoiu Cosmin</p>
+              <p class="person__role" data-ro="Programare">Programming</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/ioana-rusu.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Rusu Ioana</p>
+              <p class="person__role" data-ro="Programare, PR">Programming, PR</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/amana-cristea.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Cristea Amana</p>
+              <p class="person__role" data-ro="Programare, PR">Programming, PR</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="dept" id="dept-pr">
+          <div class="dept__head">
+            <h3 class="dept__name">PR</h3>
+            <p class="meta dept__count" data-ro="4 membri">4 members</p>
+          </div>
+          <ul class="people" role="list" data-stagger>
+            <li class="person" data-lead data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/briana-eftinca.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Eftinca Briana</p>
+              <p class="person__role" data-ro="Lider PR">PR Leader</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/ioana-dinu.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Dinu Ioana</p>
+              <p class="person__role">PR</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/carla-iordachi.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Iordachi Carla</p>
+              <p class="person__role">PR</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/alexandra-rotaru.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Rotaru Alexandra</p>
+              <p class="person__role">PR</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="network-title">
+      <div class="wrap">
+        <div class="roster__intro">
+          <h2 class="h-section" id="network-title" data-ro="Alumni, mentori și conexiuni">Alumni, mentors &amp; connections</h2>
+        </div>
+
+        <div class="dept" id="dept-mentors">
+          <div class="dept__head">
+            <h3 class="dept__name" data-ro="Mentori">Mentors</h3>
+            <p class="meta dept__count" data-ro="3 persoane">3 people</p>
+          </div>
+          <ul class="people people--compact" role="list" data-stagger>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/dl-drujescu.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Dl Drujescu</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/dna-stratulat.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Dna Stratulat</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/vlad.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Vlad</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="dept" id="dept-alumni">
+          <div class="dept__head">
+            <h3 class="dept__name">Alumni</h3>
+            <p class="meta dept__count" data-ro="4 persoane">4 people</p>
+          </div>
+          <ul class="people people--compact" role="list" data-stagger>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/robert.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Robert</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/gabi.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Gabi</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/lavinia-nicolau.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Lavinia</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/rares-mihai.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Rares</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="dept" id="dept-connections">
+          <div class="dept__head">
+            <h3 class="dept__name" data-ro="Conexiuni">Connections</h3>
+            <p class="meta dept__count" data-ro="6 persoane">6 people</p>
+          </div>
+          <ul class="people people--compact" role="list" data-stagger>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/alina-matric.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Alina Matric</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/piet-ter-schure.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Piet ter Schure</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/dl-voiculescu.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Dl Voiculescu</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/alexandra-neacsu.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Alexandra Neacsu</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/mihaela-alexandrescu.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Mihaela Alexandrescu</p>
+            </li>
+            <li class="person" data-reveal="rise">
+              <div class="person__photo"><img src="assets/web/people/catalin-pruteanu.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></div>
+              <p class="person__name">Catalin Pruteanu</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section join" aria-labelledby="join-title">
+      <div class="wrap join__inner">
+        <h2 class="display join__title" id="join-title" data-ro="Vrei să ni te alături?">Want to join us?</h2>
+        <div class="join__aside">
+          <p data-ro="Fie că dorești să susții echipa sau să devii membru, vrem să te cunoaștem.">Whether you want to sponsor our team or become a member, we'd love to hear from you.</p>
+          <a class="btn btn--primary" href="contact.html" data-ro="Contactează-ne">Get in touch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <img src="assets/web/teamlogo.webp" width="48" height="48" alt="Seramitae logo" data-ro-alt="Sigla Seramitae" loading="lazy">
+          <p data-ro="O echipă de robotică formată din elevi, care concurează în FIRST Tech Challenge.">A student-led robotics team competing in FIRST Tech Challenge.</p>
+        </div>
+        <nav aria-labelledby="footer-links">
+          <h2 id="footer-links" data-ro="Linkuri rapide">Quick links</h2>
+          <ul>
+            <li><a href="./" data-ro="Acasă">Home</a></li>
+            <li><a href="about.html" data-ro="Despre noi">About us</a></li>
+            <li><a href="robots.html" data-ro="Roboți">Robots</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 data-ro="Date de contact">Contact info</h2>
+          <address>
+            Strada Brăilei 134<br>800379 Galați<br>
+            <a href="mailto:seramitae.robotica@gmail.com">seramitae.robotica<wbr>@gmail.com</a><br>
+            <a href="tel:+40749276129">+40 749 276 129</a>
+          </address>
+        </div>
+        <div>
+          <h2 data-ro="Urmărește-ne">Follow us</h2>
+          <ul>
+            <li><a href="https://www.youtube.com/@Seramitae-official">YouTube</a></li>
+            <li><a href="https://www.instagram.com/clr_seramitae/">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@seramitae">TikTok</a></li>
+            <li><a href="https://github.com/SERAMITAE">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="site-footer__mark" aria-hidden="true" translate="no">Seramitae</p>
+      <div class="site-footer__bottom">
+        <p data-ro="© Seramitae — Echipa FTC 23486">© Seramitae — FTC Team 23486</p>
+        <button class="to-top" type="button" data-to-top><span class="to-top__mark" aria-hidden="true"></span><span data-ro="Înapoi sus">Back to top</span></button>
+        <p data-ro="Galați, România">Galați, Romania</p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,152 +1,323 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Seramitae Robotics - Building competitive robots for FIRST Tech Challenge">
-    <title>Seramitae Robotics</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-ro="Seramitae Robotics — Echipa FTC 23486">Seramitae Robotics — FTC Team 23486</title>
+  <meta name="description" content="Seramitae is FIRST Tech Challenge team 23486 from Galați, Romania: students who design, build, and code competitive robots." data-ro-content="Seramitae este echipa FIRST Tech Challenge 23486 din Galați: elevi care proiectează, construiesc și programează roboți competitivi.">
+  <link rel="canonical" href="https://www.seramitae.ro/">
+  <meta name="theme-color" content="#080809">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Seramitae Robotics">
+  <meta property="og:title" content="Seramitae Robotics — FTC Team 23486">
+  <meta property="og:description" content="FIRST Tech Challenge team 23486 from Galați, Romania: students who design, build, and code competitive robots.">
+  <meta property="og:url" content="https://www.seramitae.ro/">
+  <meta property="og:image" content="https://www.seramitae.ro/assets/web/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ro_RO">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preload" as="image" href="assets/biobuzz/turntable/s/100.webp" media="(max-width: 767px)" fetchpriority="high">
+  <link rel="preload" as="image" imagesrcset="assets/biobuzz/turntable/s/100.webp 720w, assets/biobuzz/turntable/l/100.webp 1200w" imagesizes="40vw" media="(min-width: 768px)" fetchpriority="high">
+  <script>document.documentElement.classList.add('js');try{if(localStorage.getItem('seramitae-language')==='ro')document.documentElement.lang='ro'}catch(e){}setTimeout(function(){if(!window.__seramitae)document.documentElement.classList.add('no-reveal')},2500);</script>
+  <script src="js/main.js" defer></script>
+  <script src="js/turntable.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Seramitae",
+    "alternateName": ["Seramitae Robotics", "FTC Team 23486"],
+    "url": "https://www.seramitae.ro/",
+    "logo": "https://www.seramitae.ro/assets/logos/teamlogo.png",
+    "description": "Student-led FIRST Tech Challenge robotics team from Galați, Romania.",
+    "email": "seramitae.robotica@gmail.com",
+    "telephone": "+40 749 276 129",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Strada Brăilei 134",
+      "postalCode": "800379",
+      "addressLocality": "Galați",
+      "addressCountry": "RO"
+    },
+    "sameAs": [
+      "https://www.youtube.com/@Seramitae-official",
+      "https://www.instagram.com/clr_seramitae/",
+      "https://github.com/SERAMITAE",
+      "https://www.tiktok.com/@seramitae"
+    ]
+  }
+  </script>
 </head>
 <body>
-    <header class="header">
-        <div class="container header-container">
-            <a href="index.html" class="logo">
-                <img src="assets/logos/teamlogo.png" alt="Seramitae Robotics logo">
-                <span class="brand-name">SERAMITAE</span>
-            </a>
-            <nav class="nav">
-                <ul class="nav-list">
-                    <li><a href="index.html" class="nav-link active">Home</a></li>
-                    <li><a href="about.html" class="nav-link">About</a></li>
-                    <li><a href="robots.html" class="nav-link">Robots</a></li>
-                    <li><a href="contact.html" class="nav-link nav-cta">Contact</a></li>
-                </ul>
-                <div class="site-controls" aria-label="Site preferences">
-                    <button class="control-button theme-toggle" type="button" aria-label="Switch to light mode" title="Light mode">☼</button>
-                    <button class="control-button language-toggle" type="button" aria-label="Switch language to Romanian">RO</button>
-                </div>
-                <button class="mobile-menu-btn" aria-label="Toggle menu">
-                    <span></span>
-                    <span></span>
-                    <span></span>
+  <a class="skip-link" href="#main" data-ro="Sari la conținut">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="wrap site-header__inner">
+      <a class="brand" href="./" aria-label="Seramitae, home" data-ro-aria-label="Seramitae, pagina principală">
+        <img src="assets/web/teamlogo.webp" width="36" height="36" alt="">
+        <span class="brand__name" translate="no">Seramitae</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main" data-ro-aria-label="Principal">
+        <ul class="site-nav__list" role="list">
+          <li><a class="site-nav__link" href="./" aria-current="page" data-ro="Acasă">Home</a></li>
+          <li><a class="site-nav__link" href="about.html" data-ro="Despre noi">About</a></li>
+          <li><a class="site-nav__link" href="robots.html" data-ro="Roboți">Robots</a></li>
+          <li><a class="site-nav__link" href="contact.html">Contact</a></li>
+          <li class="site-nav__indicator" aria-hidden="true" role="presentation"></li>
+        </ul>
+        <div class="site-nav__footer meta">
+          <a href="mailto:seramitae.robotica@gmail.com">seramitae.robotica@gmail.com</a>
+          <span data-ro="Echipa FTC 23486, Galați">FTC Team 23486, Galați</span>
+        </div>
+      </nav>
+      <button class="lang-toggle" type="button" data-lang-toggle aria-label="Schimbă limba în română"><span data-lang="en">EN</span><span data-lang="ro">RO</span></button>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero orbit" aria-labelledby="hero-title" data-orbit>
+      <div class="orbit__stage">
+        <div class="hero__backdrop" aria-hidden="true"></div>
+        <div class="hero__grid" aria-hidden="true"></div>
+        <div class="hero__light" aria-hidden="true" data-hero-light></div>
+        <div class="wrap hero__inner">
+          <div class="hero__top" data-orbit-fade>
+            <p class="hero__id">
+              <strong data-ro="Echipa FIRST Tech Challenge #23486">FIRST Tech Challenge Team #23486</strong>
+              <span data-ro="Galați, România">Galați, Romania</span>
+            </p>
+          </div>
+          <div class="hero__stage">
+            <h1 class="wordmark" id="hero-title" translate="no" data-orbit-dim>
+              <span class="sr-only">Seramitae</span>
+              <span class="wordmark__letters" aria-hidden="true"><span style="--d:0ms">S</span><span style="--d:55ms">e</span><span style="--d:100ms">r</span><span style="--d:140ms">a</span><span style="--d:175ms">m</span><span style="--d:205ms">i</span><span style="--d:230ms">t</span><span style="--d:250ms">a</span><span style="--d:265ms">e</span></span>
+            </h1>
+            <figure class="turntable" data-turntable data-frames="120" data-hero-frame="100" data-src-l="assets/biobuzz/turntable/l/{i}.webp" data-src-s="assets/biobuzz/turntable/s/{i}.webp">
+              <div class="turntable__body" data-orbit-lift>
+                <div class="hero__floor" aria-hidden="true"></div>
+                <div class="turntable__platter" aria-hidden="true" data-turntable-platter></div>
+                <picture>
+                  <source media="(max-width: 767px)" srcset="assets/biobuzz/turntable/s/100.webp">
+                  <img class="turntable__poster" src="assets/biobuzz/turntable/l/100.webp" srcset="assets/biobuzz/turntable/s/100.webp 720w, assets/biobuzz/turntable/l/100.webp 1200w" sizes="40vw" width="1200" height="982" alt="CAD render of BioBuzz, Seramitae's FTC robot" data-ro-alt="Randare CAD a robotului BioBuzz, robotul FTC al echipei Seramitae" fetchpriority="high">
+                </picture>
+                <canvas class="turntable__canvas" aria-hidden="true"></canvas>
+                <div class="turntable__grip" data-turntable-grip role="slider" tabindex="0" aria-label="Rotate BioBuzz" data-ro-aria-label="Rotește robotul BioBuzz" aria-valuemin="0" aria-valuemax="357" aria-valuenow="300" aria-valuetext="300°" hidden></div>
+              </div>
+              <figcaption class="turntable__readout">
+                <span class="turntable__name" translate="no">BioBuzz</span>
+                <span class="turntable__angle" data-turntable-angle aria-hidden="true">300°</span>
+                <button class="turntable__toggle" type="button" data-turntable-toggle aria-pressed="false" aria-label="Pause rotation" data-ro-aria-label="Oprește rotirea">
+                  <svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path class="turntable__toggle-pause" d="M3 2h3v10H3zM8 2h3v10H8z"/><path class="turntable__toggle-play" d="M3.5 1.6v10.8L12.5 7z"/></svg>
                 </button>
-            </nav>
+                <span class="turntable__hint" data-turntable-hint hidden><span class="turntable__hint-fine" data-ro="Trage pentru a-l roti">Drag to rotate</span><span class="turntable__hint-touch" data-ro="Glisează lateral pentru a-l roti">Swipe sideways to rotate</span></span>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="hero__foot" data-orbit-fade>
+            <div>
+              <p class="hero__lead" data-ro="Suntem o echipă de elevi pasionați care proiectează, construiesc și programează roboți competitivi pentru FIRST Tech Challenge.">We're a team of passionate students designing, building, and coding competitive robots for FIRST Tech Challenge competitions.</p>
+              <a class="hero__cue" href="#intro"><span class="hero__cue-line" aria-hidden="true"></span><span data-ro="Descoperă echipa">Explore the team</span></a>
+            </div>
+            <div class="btn-row">
+              <a class="btn btn--primary" href="robots.html" data-ro="Vezi roboții">View our robots</a>
+              <a class="btn btn--ghost" href="about.html" data-ro="Cunoaște echipa">Meet the team</a>
+            </div>
+          </div>
         </div>
-    </header>
+      </div>
 
-    <main>
-        <section class="hero">
-            <div class="container hero-container">
-                <div class="hero-content fade-in">
-                    <h1 class="hero-title"><span>Building the</span> <span class="text-accent">Future</span> <span>of Robotics</span></h1>
-                    <p class="hero-subtitle">We're a team of passionate students designing, building, and coding competitive robots for FIRST Tech Challenge competitions.</p>
-                    <div class="hero-buttons">
-                        <a href="robots.html" class="btn btn-primary">View Our Robots</a>
-                        <a href="about.html" class="btn btn-secondary">Meet the Team</a>
-                    </div>
-                </div>
-                <div class="hero-media fade-in">
-                    <div class="hero-video">
-                        <iframe
-                            src="https://www.youtube-nocookie.com/embed/dYU4OGqI3Lc"
-                            title="Seramitae video"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            allowfullscreen>
-                        </iframe>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section bg-secondary">
-            <div class="container">
-                <div class="section-header fade-in">
-                    <h2 class="section-title">Who Are We?</h2>
-                    <div class="title-underline"></div>
-                </div>
-                <div class="about-grid">
-                    <div class="about-text fade-in">
-                        <p>We're Seramitae, a competitive robotics team competing in FIRST Tech Challenge. Our team brings together students passionate about engineering, programming, and design.</p>
-                        <p>From mechanical design to autonomous programming, we handle every aspect of robot development. We've competed at national championships and qualified for international events.</p>
-                        <a href="about.html" class="btn btn-primary">Learn More</a>
-                    </div>
-                    <div class="about-image fade-in">
-                        <img class="about-team-photo about-team-art" src="assets/images/team-2026-hq.png" alt="Team photo from 2026 season">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section bg-secondary">
-            <div class="container">
-                <div class="section-header fade-in">
-                    <h2 class="section-title">Our Sponsors</h2>
-                    <div class="title-underline"></div>
-                </div>
-                <div class="sponsors-marquee fade-in">
-                    <div class="sponsors-track">
-                        <div class="sponsor-set">
-                            <div class="sponsor-card"><img src="assets/logos/dmt.png" alt="DMT Marine Equipment"></div>
-                            <div class="sponsor-card"><img src="assets/logos/lemacons.png" alt="Lemacons"></div>
-                            <div class="sponsor-card"><img src="assets/logos/frizon.png" alt="Frizon"></div>
-                            <div class="sponsor-card"><img src="assets/logos/iapan.png" alt="IAPAN"></div>
-                        </div>
-                        <div class="sponsor-set" aria-hidden="true">
-                            <div class="sponsor-card"><img src="assets/logos/dmt.png" alt=""></div>
-                            <div class="sponsor-card"><img src="assets/logos/lemacons.png" alt=""></div>
-                            <div class="sponsor-card"><img src="assets/logos/frizon.png" alt=""></div>
-                            <div class="sponsor-card"><img src="assets/logos/iapan.png" alt=""></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="cta-section">
-            <div class="container fade-in">
-                <h2>Ready to join the revolution?</h2>
-                <p>Whether you want to sponsor our team or become a member, we'd love to hear from you.</p>
-                <a href="contact.html" class="btn btn-primary">Get in Touch</a>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container footer-grid">
-            <div class="footer-col">
-                <img class="footer-logo" src="assets/logos/teamlogo.png" alt="Seramitae Robotics logo">
-                <p class="footer-text">A student-led robotics team competing in FIRST Tech Challenge.</p>
-            </div>
-            <div class="footer-col">
-                <h4>Quick Links</h4>
-                <ul class="footer-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="robots.html">Robots</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Contact Info</h4>
-                <p class="footer-text">Strada Brăilei 134<br>800379 Galați<br>seramitae@cncn.ro</p>
-            </div>
-            <div class="footer-col">
-                <h4>Follow Us</h4>
-                <div class="social-links">
-                    <a href="https://www.youtube.com/@Seramitae-official" class="social-link">YouTube</a>
-                    <a href="https://www.instagram.com/clr_seramitae/" class="social-link">Instagram</a>
-                    <a href="https://github.com/SERAMITAE" class="social-link">GitHub</a>
-                </div>
-            </div>
+      <section class="orbit__details" aria-labelledby="details-title">
+        <div class="wrap orbit__details-inner">
+          <h2 class="h-section orbit__title" id="details-title" data-orbit-chapter="0.1 0.96" data-ro="BioBuzz, de aproape">BioBuzz, up close</h2>
+          <figure class="detail" data-orbit-chapter="0.14 0.4">
+            <div class="detail__frame"><img src="assets/biobuzz/intake-640.webp" srcset="assets/biobuzz/intake-640.webp 640w, assets/biobuzz/intake-1120.webp 1120w" sizes="(min-width: 768px) 26rem, 92vw" width="1120" height="700" alt="Close-up CAD render of BioBuzz's intake" data-ro-alt="Randare CAD de aproape a intake-ului robotului BioBuzz" loading="lazy" decoding="async"></div>
+            <figcaption class="detail__name">Intake</figcaption>
+          </figure>
+          <figure class="detail" data-orbit-chapter="0.4 0.66">
+            <div class="detail__frame"><img src="assets/biobuzz/turret-640.webp" srcset="assets/biobuzz/turret-640.webp 640w, assets/biobuzz/turret-1120.webp 1120w" sizes="(min-width: 768px) 26rem, 92vw" width="1120" height="700" alt="Close-up CAD render of BioBuzz's turrets" data-ro-alt="Randare CAD de aproape a turelelor robotului BioBuzz" loading="lazy" decoding="async"></div>
+            <figcaption class="detail__name" data-ro="Turelă">Turret</figcaption>
+          </figure>
+          <figure class="detail" data-orbit-chapter="0.66 0.92">
+            <div class="detail__frame"><img src="assets/biobuzz/shooter-640.webp" srcset="assets/biobuzz/shooter-640.webp 640w, assets/biobuzz/shooter-1120.webp 1120w" sizes="(min-width: 768px) 26rem, 92vw" width="1120" height="700" alt="Close-up CAD render of BioBuzz's shooter" data-ro-alt="Randare CAD de aproape a lansatorului robotului BioBuzz" loading="lazy" decoding="async"></div>
+            <figcaption class="detail__name" data-ro="Lansator">Shooter</figcaption>
+          </figure>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; Seramitae - FTC Team 23486</p>
-        </div>
-    </footer>
+      </section>
+    </section>
 
-    <script src="js/main.js"></script>
+    <section class="section" id="intro" aria-labelledby="intro-title">
+      <div class="wrap grid">
+        <div class="intro__head">
+          <h2 class="h-section" id="intro-title" data-ro="Cine suntem">Who we are</h2>
+        </div>
+        <div class="intro__body prose">
+          <p class="lead" data-ro="Suntem Seramitae, o echipă competitivă de robotică din FIRST Tech Challenge. Reunim elevi pasionați de inginerie, programare și design.">We're Seramitae, a competitive robotics team competing in FIRST Tech Challenge. Our team brings together students passionate about engineering, programming, and design.</p>
+          <p data-ro="De la design mecanic la programare autonomă, ne ocupăm de fiecare etapă a dezvoltării robotului. Am concurat la campionate naționale și ne-am calificat la evenimente internaționale.">From mechanical design to autonomous programming, we handle every aspect of robot development. We've competed at national championships and qualified for international events.</p>
+          <p><a class="text-link" href="about.html"><span data-ro="Află mai multe despre echipă">Learn more about the team</span><span class="text-link__rule" aria-hidden="true"></span></a></p>
+        </div>
+        <figure class="intro__number">
+          <div data-reveal="wipe">
+            <img src="assets/web/team-booth-1400.webp" srcset="assets/web/team-booth-800.webp 800w, assets/web/team-booth-1400.webp 1400w, assets/web/team-booth-2200.webp 2200w" sizes="(min-width: 1440px) 1360px, 94vw" width="2200" height="1311" alt="Seramitae team members in black team T-shirts at their competition booth, behind a table with the SERAMITAE 23486 banner" data-ro-alt="Membri Seramitae în tricourile negre ale echipei, la standul de competiție, în spatele unei mese cu bannerul SERAMITAE 23486" loading="lazy" decoding="async">
+          </div>
+          <figcaption class="meta">
+            <span data-ro="Echipa la standul de competiție">The team at its competition booth</span>
+            <span>FTC #23486</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="film-title">
+      <div class="wrap">
+        <div class="film__head">
+          <h2 class="h-section" id="film-title" data-ro="Noi suntem Seramitae">We are Seramitae</h2>
+          <p class="muted" data-ro="Filmul echipei, de pe canalul nostru de YouTube.">The team film, from our YouTube channel.</p>
+        </div>
+        <div data-reveal="wipe">
+          <div class="film frame__clip" data-film data-video-id="dYU4OGqI3Lc" data-title="Noi suntem Seramitae">
+            <img src="https://i.ytimg.com/vi/dYU4OGqI3Lc/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
+            <a class="film__play" href="https://www.youtube.com/watch?v=dYU4OGqI3Lc" aria-label="Play the video “Noi suntem Seramitae”" data-ro-aria-label="Redă filmul „Noi suntem Seramitae”">
+              <span class="film__button" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path fill="currentColor" d="M5 3.5v17L20 12z"/></svg></span>
+              <span class="film__label" aria-hidden="true">Noi suntem Seramitae</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="seasons-title">
+      <div class="wrap">
+        <div class="seasons__head">
+          <h2 class="h-section" id="seasons-title" data-ro="Roboții noștri, pe sezoane">Our robots by season</h2>
+          <a class="text-link" href="robots.html"><span data-ro="Toți roboții">All robots</span><span class="text-link__rule" aria-hidden="true"></span></a>
+        </div>
+        <div class="log" data-stagger>
+          <a class="log__row" href="robots.html#cipi" data-reveal="rise">
+            <span class="log__name">Cipi</span>
+            <span class="log__season">Into The Deep<span class="num">2024–2025</span></span>
+            <span class="log__note" data-ro="A concurat la Campionatul Național și s-a calificat la Chicago Robotics Invitational.">Competed at the National Championship and qualified for the Chicago Robotics Invitational.</span>
+            <span class="log__weight">15 kg</span>
+          </a>
+          <a class="log__row" href="robots.html#nasu-1" data-reveal="rise">
+            <span class="log__name">Nasu 1.0</span>
+            <span class="log__season">DECODE<span class="num">2025–2026</span></span>
+            <span class="log__note" data-ro="Prima noastră victorie la un League Meet.">Our very first League Meet victory.</span>
+            <span class="log__weight">8 kg</span>
+          </a>
+          <a class="log__row" href="robots.html#nasu-2" data-reveal="rise">
+            <span class="log__name">Nasu 2.0–2.1</span>
+            <span class="log__season">DECODE<span class="num">2025–2026</span></span>
+            <span class="log__note" data-ro="Rezultatul de la Campionatul Regional ne-a calificat la Campionatul Național.">Our Regional Championship performance qualified us for the National Championship.</span>
+            <span class="log__weight">15 kg</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="outreach-title">
+      <div class="wrap grid split">
+        <figure class="split__media" data-reveal="wipe-x">
+          <div class="frame__clip parallax">
+            <img src="assets/web/our-mission-outreach.webp" width="620" height="322" alt="A Seramitae team member demonstrating a robot to children" data-ro-alt="Un membru Seramitae prezintă un robot unor copii" loading="lazy" decoding="async">
+          </div>
+        </figure>
+        <div class="split__text prose">
+          <h2 class="h-section" id="outreach-title" data-ro="Construim mai mult decât roboți">We build more than robots</h2>
+          <p data-ro="Prin proiecte precum Caravana Seramitae și STEM Beyond Borders, creăm experiențe STEM practice, mentorăm elevi mai mici și colaborăm cu comunități FIRST din România și din străinătate.">Through projects such as Caravana Seramitae and STEM Beyond Borders, we create hands-on STEM experiences, mentor younger students, and collaborate with FIRST communities in Romania and abroad.</p>
+          <p><a class="text-link" href="about.html"><span data-ro="Misiunea noastră">Our mission</span><span class="text-link__rule" aria-hidden="true"></span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="sponsors-title">
+      <div class="wrap">
+        <div class="sponsors__head">
+          <h2 class="h-section" id="sponsors-title" data-ro="Sponsorii noștri">Our sponsors</h2>
+          <p class="muted" data-ro="Companiile care susțin echipa noastră.">The companies that support our team.</p>
+        </div>
+        <ul class="sponsors__list" role="list" data-stagger>
+          <li class="sponsor" data-reveal="fade">
+            <div class="sponsor__plate"><img src="assets/web/logo-dmt.webp" width="344" height="111" alt="DMT Marine Equipment" loading="lazy" decoding="async"></div>
+            <span class="sponsor__name" aria-hidden="true">DMT Marine Equipment</span>
+          </li>
+          <li class="sponsor" data-reveal="fade">
+            <div class="sponsor__plate"><img src="assets/web/logo-lemacons.webp" width="391" height="109" alt="Lemacons" loading="lazy" decoding="async"></div>
+            <span class="sponsor__name" aria-hidden="true">Lemacons</span>
+          </li>
+          <li class="sponsor" data-reveal="fade">
+            <div class="sponsor__plate"><img src="assets/web/logo-frizon.webp" width="480" height="250" alt="Frizon" loading="lazy" decoding="async"></div>
+            <span class="sponsor__name" aria-hidden="true">Frizon</span>
+          </li>
+          <li class="sponsor" data-reveal="fade">
+            <div class="sponsor__plate"><img src="assets/web/logo-iapan.webp" width="412" height="77" alt="IAPAN" loading="lazy" decoding="async"></div>
+            <span class="sponsor__name" aria-hidden="true">IAPAN</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section join" aria-labelledby="join-title">
+      <div class="wrap join__inner">
+        <h2 class="display join__title" id="join-title" data-ro="Susține echipa sau alătură-te ei.">Sponsor the team, or join it.</h2>
+        <div class="join__aside">
+          <p data-ro="Fie că dorești să susții echipa sau să devii membru, vrem să te cunoaștem.">Whether you want to sponsor our team or become a member, we'd love to hear from you.</p>
+          <a class="btn btn--primary" href="contact.html" data-ro="Contactează-ne">Get in touch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <img src="assets/web/teamlogo.webp" width="48" height="48" alt="Seramitae logo" data-ro-alt="Sigla Seramitae" loading="lazy">
+          <p data-ro="O echipă de robotică formată din elevi, care concurează în FIRST Tech Challenge.">A student-led robotics team competing in FIRST Tech Challenge.</p>
+        </div>
+        <nav aria-labelledby="footer-links">
+          <h2 id="footer-links" data-ro="Linkuri rapide">Quick links</h2>
+          <ul>
+            <li><a href="./" data-ro="Acasă">Home</a></li>
+            <li><a href="about.html" data-ro="Despre noi">About us</a></li>
+            <li><a href="robots.html" data-ro="Roboți">Robots</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 data-ro="Date de contact">Contact info</h2>
+          <address>
+            Strada Brăilei 134<br>800379 Galați<br>
+            <a href="mailto:seramitae.robotica@gmail.com">seramitae.robotica<wbr>@gmail.com</a><br>
+            <a href="tel:+40749276129">+40 749 276 129</a>
+          </address>
+        </div>
+        <div>
+          <h2 data-ro="Urmărește-ne">Follow us</h2>
+          <ul>
+            <li><a href="https://www.youtube.com/@Seramitae-official">YouTube</a></li>
+            <li><a href="https://www.instagram.com/clr_seramitae/">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@seramitae">TikTok</a></li>
+            <li><a href="https://github.com/SERAMITAE">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="site-footer__mark" aria-hidden="true" translate="no">Seramitae</p>
+      <div class="site-footer__bottom">
+        <p data-ro="© Seramitae — Echipa FTC 23486">© Seramitae — FTC Team 23486</p>
+        <button class="to-top" type="button" data-to-top><span class="to-top__mark" aria-hidden="true"></span><span data-ro="Înapoi sus">Back to top</span></button>
+        <p data-ro="Galați, România">Galați, Romania</p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
